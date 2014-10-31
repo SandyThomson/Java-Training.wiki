@@ -3,9 +3,27 @@ This course follows the Oracle "Java: A Beginner's Guide" book (6th Ed), initial
 ### Participants
 
 The following 2 groups are participating in this session:
+#### Group 1
+| Name            | Github Name  | Initials |
+| --------------- | ------------ | -------- |
+| Andrew Davey    | ardavey      | ard      |
+| Graham Davidson |              | gxd      |
+| Michael Wambeek | Spinodal     | mssw     |
+| Malcolm Murray  | mocathe1st   | mcm      |
+| Normal Little   | NormanLittle | ncl      |
+| Robbie Durie    | Utopia1138   | red      |
+| Richard Ince    | dickyince    | rpi      |
 
-   * Group 1: ard, gxd, mssw, mcm, ncl, red, rpi
-   * Group 2: sdt, wpb, ajd, dcox, dxc, spg, andy
+#### Group 2
+| Name           | Github Name   | Initials |
+| -------------- | ------------- | -------- |
+| Sandy Thomson  | SandyThomson  | sdt      |
+| Wayne Booth    | clearscene    | wpb      |
+| Alex Deas      | alexdeas      | ajd      |
+| Dave Cox       | codavex       | dcox     |
+| David Caldwell | DavidCaldwell | dxc      |
+| Simon Gross    | SimonGross    | spg      |
+| Andy Diack     | fitzretsil    | apwd     |
 
 ### Course Format and Expectations
 
