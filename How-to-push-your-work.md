@@ -6,6 +6,7 @@ The plan at the moment is to keep the folder in the master branch blank and mana
 - do your work on the new branch
 - when you are ready to submit your work push the branch to origin
 - in github raise a new pull request for the branch that you have just pushed
+- assign the pull request to either SandyThomson or ardavey depending on which group you are in
 - this pull request will then be peer reviewed
 - after the weeks meeting this pull request will be closed
 
