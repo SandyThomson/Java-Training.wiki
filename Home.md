@@ -1,11 +1,13 @@
-Welcome to the Java-Training wiki!
-
 This course follows the Oracle "Java: A Beginner's Guide" book (6th Ed), initially covering 1 chapter per week.
+
+### Participants
 
 The following 2 groups are participating in this session:
 
    * Group 1: ard, gxd, mssw, mcm, ncl, red, rpi
    * Group 2: sdt, wpb, ajd, dcox, dxc, spg, andy
+
+### Course Format and Expectations
 
 The expectation is that participants will read through the chapter and complete the set of exercises, partially in their own time, following the below schedule until the whole book has been covered:
    * Saturday to Thursday
