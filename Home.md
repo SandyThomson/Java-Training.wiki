@@ -10,10 +10,10 @@ The following 2 groups are participating in this session:
 ### Course Format and Expectations
 
 The expectation is that participants will read through the chapter and complete the set of exercises, partially in their own time, following the below schedule until the whole book has been covered:
-   * Saturday to Thursday
+   * _Saturday to Thursday_
       * Read the chapter.
-      * Write solutions to the end of chapter exercises, submit your branch and create a pull request *no later than 10:00AM Thursday*.
-   * Thursday
-      * Participants will informally review each others work.  We will either do this on a schedule so that each person looks at only 2 others' work, or everyone can skim over everything if they wish (or have the time) - *TBC*
-   * Friday
+      * Write solutions to the end of chapter exercises, submit your branch and create a pull request **no later than 10:00AM Thursday**.
+   * _Thursday_
+      * Participants will informally review each others work.  We will either do this on a schedule so that each person looks at only 2 others' work, or everyone can skim over everything if they wish (or have the time) - **TBC**
+   * _Friday_
       * Each group will gather in a meeting room for an hour to discuss the various solutions.
