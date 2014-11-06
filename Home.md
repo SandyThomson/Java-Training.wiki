@@ -8,11 +8,12 @@ The following 2 groups are participating in this session:
 | --------------- | ------------ | -------- |
 | Andrew Davey    | ardavey      | ard      |
 | Graham Davidson |              | gxd      |
-| Michael Wambeek | Spinodal     | mssw     |
-| Malcolm Murray  | mocathe1st   | mcm      |
-| Normal Little   | NormanLittle | ncl      |
 | Robbie Durie    | Utopia1138   | red      |
 | Richard Ince    | dickyince    | rpi      |
+| Normal Little   | NormanLittle | ncl      |
+| Malcolm Murray  | mocathe1st   | mcm      |
+| Michael Wambeek | Spinodal     | mssw     |
+
 
 #### Group 2
 | Name           | Github Name   | Initials |
