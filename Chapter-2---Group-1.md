@@ -8,4 +8,4 @@
 | Richard Ince                              |     |  O  |     | --- |     |  O  |      |
 | Normal Little                             |     |     |  O  |     | --- |     |  O   |
 | Malcolm Murray                            |     |     |     |  O  |     | --- |      |
-| Michael Wambeek                           |     |  O  |     |     |     |  O  |      |
+| Michael Wambeek                           |     |  O  |     |     |     |  O  | ---  |
