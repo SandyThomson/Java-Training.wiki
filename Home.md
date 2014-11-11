@@ -4,15 +4,15 @@ This course follows the Oracle "Java: A Beginner's Guide" book (6th Ed), initial
 
 The following 2 groups are participating in this session:
 #### Group 1
-| Name            | Github Name  | Initials |
-| --------------- | ------------ | -------- |
-| Andrew Davey    | ardavey      | ard      |
-| Graham Davidson |              | gxd      |
-| Robbie Durie    | Utopia1138   | red      |
-| Richard Ince    | dickyince    | rpi      |
-| Normal Little   | NormanLittle | ncl      |
-| Malcolm Murray  | mocathe1st   | mcm      |
-| Michael Wambeek | Spinodal     | mssw     |
+| Name            | Github Name    | Initials |
+| --------------- | -------------- | -------- |
+| Andrew Davey    | ardavey        | ard      |
+| Graham Davidson | GrahamDavidson | gxd      |
+| Robbie Durie    | Utopia1138     | red      |
+| Richard Ince    | dickyince      | rpi      |
+| Normal Little   | NormanLittle   | ncl      |
+| Malcolm Murray  | mocathe1st     | mcm      |
+| Michael Wambeek | Spinodal       | mssw     |
 
 
 #### Group 2
