@@ -33,6 +33,6 @@ The expectation is that participants will read through the chapter and complete 
       * Read the chapter.
       * Write solutions to the end of chapter exercises, submit your branch and create a pull request **no later than 10:00AM Thursday**.
    * _Thursday_
-      * Participants will informally review each others work.  We will either do this on a schedule so that each person looks at only 2 others' work, or everyone can skim over everything if they wish (or have the time) - **TBC**
+      * Participants will informally review each others work.  We will do this on a schedule by which everyone will review 2 other people's work - see the relevant Wiki page for the current chapter.
    * _Friday_
       * Each group will gather in a meeting room for an hour to discuss the various solutions.  After the meeting, all open pull requests for that week will be closed.
