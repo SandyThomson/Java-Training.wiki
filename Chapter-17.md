@@ -1,0 +1,1 @@
+Just review anyone who bothered to do the exercises this week.
